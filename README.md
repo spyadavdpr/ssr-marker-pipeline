@@ -25,7 +25,7 @@ The workflow integrates SSR detection, annotation, primer design, and validation
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ssr-marker-pipeline.git
+git clone https://github.com/spyadavdpr/ssr-marker-pipeline.git
 cd ssr-marker-pipeline
 pip install -r requirements.txt
 ```
